@@ -1,0 +1,44 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Rahul",
+      "course": "B.Tech - Computer Science",
+      "email": "rahul.kumar@example.com",
+      "mobileNumber": "9876543210",
+      "admissionDate": "2024-01-15"
+    },
+    {
+      "id": "2",
+      "name": "Priya Sharma",
+      "course": "B.Tech - Electronics",
+      "email": "priya.sharma@example.com",
+      "mobileNumber": "8765432109",
+      "admissionDate": "2024-02-20"
+    },
+    {
+      "id": "3",
+      "name": "Amit Patel",
+      "course": "B.A - Economics",
+      "email": "amit.patel@example.com",
+      "mobileNumber": "7654321098",
+      "admissionDate": "2024-03-10"
+    },
+    {
+      "id": "4",
+      "name": "Neha Singh",
+      "course": "BBA - Management",
+      "email": "neha.singh@example.com",
+      "mobileNumber": "6543210987",
+      "admissionDate": "2024-04-05"
+    },
+    {
+      "id": "5",
+      "name": "Vikram Das",
+      "course": "B.Tech - Mechanical",
+      "email": "vikram.das@example.com",
+      "mobileNumber": "5432109876",
+      "admissionDate": "2024-05-12"
+    }
+  ]
+}

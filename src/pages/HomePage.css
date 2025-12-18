@@ -1,0 +1,44 @@
+.home-page {
+  width: 100%;
+  animation: fadeIn 0.3s ease-in;
+}
+
+.edit-form-container {
+  max-width: 800px;
+  margin: 0 auto 40px;
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 12px;
+  border: 2px solid #f0f4ff;
+  animation: slideInDown 0.3s ease-out;
+}
+
+.edit-form-container .form-container {
+  margin: 0;
+}
+
+.edit-form-container .form-card {
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.1);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
